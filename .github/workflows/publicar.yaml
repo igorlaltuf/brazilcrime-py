@@ -1,0 +1,31 @@
+# Publica no PyPI quando uma release do GitHub é publicada (etiqueta vX.Y.Z).
+#
+# Usa trusted publishing: no PyPI, o projeto "brazilcrime" deve ter este
+# repositório, este workflow (publicar.yaml) e o ambiente "pypi" cadastrados
+# como publicador confiável. Nenhuma senha ou token fica no GitHub.
+
+name: Publicar no PyPI
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+      - name: Conferir a versão
+        run: |
+          versao=$(uv version --short)
+          if [ "v$versao" != "${{ github.event.release.tag_name }}" ]; then
+            echo "A etiqueta ${{ github.event.release.tag_name }} não bate com a versão $versao do pyproject.toml."
+            exit 1
+          fi
+      - run: uv run --frozen pytest
+      - run: uv build
+      - uses: pypa/gh-action-pypi-publish@release/v1
