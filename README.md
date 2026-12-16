@@ -61,7 +61,7 @@ trocada com a variável de ambiente `BRAZILCRIME_CACHE_DIR`).
 import brazilcrime as bc
 
 info = bc.sinesp_vde_info()
-info["versao"]  # versão da cópia, por exemplo "dados-2026-12-10"
+info["versao"]  # versão da cópia, por exemplo "dados-2026-12-16"
 info["extraido_em"]  # data em que as planilhas foram baixadas
 info["periodo_fim"]  # último mês coberto
 info["cobertura"]  # primeiro e último mês com dado de cada série
@@ -76,7 +76,7 @@ mensagem da consulta e passe-a em `data_version`. A versão fixa as contagens e
 a população usada nas taxas:
 
 ```python
-dados = bc.get_sinesp_vde_data(state="PE", data_version="dados-2026-12-10")
+dados = bc.get_sinesp_vde_data(state="PE", data_version="dados-2026-12-16")
 ```
 
 ### Sem internet

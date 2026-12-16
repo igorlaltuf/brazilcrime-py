@@ -100,7 +100,7 @@ def get_sinesp_vde_data(
     **Reproducibility.** ``data_version="latest"`` uses the most recent copy.
     To get the same results later, record the version reported in the message
     (or by :func:`sinesp_vde_info`) and pass it in ``data_version``, e.g.
-    ``data_version="dados-2026-12-10"``: every copy stays available.
+    ``data_version="dados-2026-12-16"``: every copy stays available.
 
     Without internet access, the function uses the most recent copy already
     downloaded; if there is none, it returns None with a message.
@@ -129,7 +129,7 @@ def get_sinesp_vde_data(
         Population used to compute rates per 100,000 inhabitants (see
         :func:`sinesp_vde_pop`). Default None, no rates.
     data_version : str
-        "latest" (default), a version such as "dados-2026-12-10", or "amostra".
+        "latest" (default), a version such as "dados-2026-12-16", or "amostra".
 
     Returns
     -------
@@ -343,7 +343,7 @@ def sinesp_vde_info(data_version="latest"):
     Parameters
     ----------
     data_version : str
-        "latest" (default), a version such as "dados-2026-12-10" or "amostra".
+        "latest" (default), a version such as "dados-2026-12-16" or "amostra".
 
     Returns
     -------
@@ -387,7 +387,7 @@ def sinesp_vde_pop(data_version="latest"):
     Parameters
     ----------
     data_version : str
-        "latest" (default), a version such as "dados-2026-12-10" or "amostra".
+        "latest" (default), a version such as "dados-2026-12-16" or "amostra".
 
     Returns
     -------

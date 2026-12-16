@@ -45,7 +45,7 @@ def test_erros_de_argumento():
     with pytest.raises(ValueError, match="`granularity`"):
         bc.get_sinesp_vde_data(granularity="day", **A)
     with pytest.raises(ValueError, match="`data_version`"):
-        bc.get_sinesp_vde_data(data_version="2026-12-10")
+        bc.get_sinesp_vde_data(data_version="2026-12-16")
     with pytest.raises(ValueError, match="not both"):
         bc.get_sinesp_vde_data(state="AC", city=["Rio Branco", 1200401], **A)
 

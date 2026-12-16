@@ -123,7 +123,7 @@ def aviso_sem_dados(detalhe: str) -> None:
 
 ERRO_VERSAO = (
     '`data_version` must be "latest", "amostra" or a version such as '
-    '"dados-2026-12-10".'
+    '"dados-2026-12-16".'
 )
 
 

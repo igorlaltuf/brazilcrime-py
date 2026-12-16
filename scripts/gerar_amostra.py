@@ -4,7 +4,7 @@ A amostra repete a do pacote R (R/sysdata.rda): as linhas de uma UF, os
 metadados com a cobertura dessa UF e a população dessa UF. Deve ser gerada de
 novo quando o pacote R atualizar a dele, a partir da mesma versão da base:
 
-    uv run python scripts/gerar_amostra.py dados-2026-12-10
+    uv run python scripts/gerar_amostra.py dados-2026-12-16
 
 Usa o cache e o endereço das releases do pacote (BRAZILCRIME_DADOS_URL).
 """

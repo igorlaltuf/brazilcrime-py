@@ -1,5 +1,5 @@
 {
- "extraido_em": "2026-12-10",
+ "extraido_em": "2026-12-16",
  "fonte": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/base-de-dados-e-notas-metodologicas-dos-gestores-estaduais-sinesp-vde-2022-e-2023",
  "periodo_inicio": "2015-01-01",
  "periodo_fim": "2026-10-01",
@@ -61,6 +61,20 @@
    764820,
    832302,
    693138
+  ]
+ },
+ "populacao": {
+  "fonte": [
+   "datasus",
+   "ibge"
+  ],
+  "ano_inicio": [
+   2015,
+   2015
+  ],
+  "ano_fim": [
+   2025,
+   2026
   ]
  },
  "cobertura": {
@@ -1230,20 +1244,6 @@
    "O Corpo de Bombeiros não tem dados anteriores a 2023.",
    "A Polícia Científica não conseguiu consolidar o período.",
    "A Polícia Científica não conseguiu consolidar o período."
-  ]
- },
- "populacao": {
-  "fonte": [
-   "datasus",
-   "ibge"
-  ],
-  "ano_inicio": [
-   2015,
-   2015
-  ],
-  "ano_fim": [
-   2025,
-   2026
   ]
  }
 }
