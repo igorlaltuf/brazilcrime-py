@@ -1,4 +1,9 @@
-# brazilcrime
+# brazilcrime <img src="https://raw.githubusercontent.com/igorlaltuf/brazilcrime-py/main/docs/logo.png" align="right" height="139" alt="Logo do brazilcrime" />
+
+[![PyPI](https://img.shields.io/pypi/v/brazilcrime)](https://pypi.org/project/brazilcrime/)
+[![Downloads por mês](https://static.pepy.tech/badge/brazilcrime/month)](https://pepy.tech/projects/brazilcrime)
+[![Downloads](https://static.pepy.tech/badge/brazilcrime)](https://pepy.tech/projects/brazilcrime)
+[![CI](https://github.com/igorlaltuf/brazilcrime-py/actions/workflows/ci.yaml/badge.svg)](https://github.com/igorlaltuf/brazilcrime-py/actions/workflows/ci.yaml)
 
 O `brazilcrime` dá acesso, em Python, aos dados de segurança pública do Sinesp
 VDE (Validador de Dados Estatísticos), publicados pelo Ministério da Justiça e

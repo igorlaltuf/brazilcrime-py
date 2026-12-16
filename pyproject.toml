@@ -1,6 +1,6 @@
 [project]
 name = "brazilcrime"
-version = "0.1.0"
+version = "0.1.1"
 description = "Accesses Brazilian public security data from SINESP VDE since 2015"
 readme = "README.md"
 license = "MIT"
