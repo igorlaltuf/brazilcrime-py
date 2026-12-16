@@ -5,10 +5,11 @@ description = "Accesses Brazilian public security data from SINESP VDE since 201
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
+# Só os nomes: com e-mail, a página do PyPI mostra apenas o primeiro autor.
 authors = [
-    { name = "Giovanni Vargette", email = "g216978@dac.unicamp.br" },
-    { name = "Igor Laltuf", email = "igorlaltuf@gmail.com" },
-    { name = "Marcelo Justus", email = "mjustus@unicamp.br" },
+    { name = "Giovanni Vargette" },
+    { name = "Igor Laltuf" },
+    { name = "Marcelo Justus" },
 ]
 maintainers = [
     { name = "Igor Laltuf", email = "igorlaltuf@gmail.com" },
