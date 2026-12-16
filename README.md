@@ -48,8 +48,9 @@ Requer Python 3.11 ou mais recente. As dependências são `pandas`, `pyarrow` e
 datada da base. Todo mês, um job do GitHub Actions do pacote R baixa as
 planilhas do Ministério e, se elas mudaram, publica uma cópia nova como
 [release do repositório BrazilCrime](https://github.com/GiovanniVargette/BrazilCrime/releases),
-com a etiqueta `dados-AAAA-MM-DD`. Cada release traz os dados em `.rds`, para o
-R, e em Parquet, para o Python.
+com a etiqueta `dados-AAAA-MM-DD`. Cada release traz um arquivo Parquet por ano,
+a população em Parquet e os metadados em JSON, os mesmos arquivos lidos pelo
+pacote R.
 
 A cópia não vem com a biblioteca: é baixada na primeira consulta (cerca de 4 MB
 para todos os anos; só os anos pedidos são baixados) e fica guardada no
